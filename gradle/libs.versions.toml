@@ -19,7 +19,7 @@ kover = "org.jetbrains.kotlinx.kover:0.9.11"
 
 kotlin = "2.4.21"
 mockito = "5.24.0"
-gradle = "9.8.2"
+gradle = "9.9.3"
 
 plugin-version = "2.0.2"
 
