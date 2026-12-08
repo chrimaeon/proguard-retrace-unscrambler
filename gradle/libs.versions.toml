@@ -17,7 +17,7 @@ kover = "org.jetbrains.kotlinx.kover:0.9.11"
 
 [versions]
 
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 mockito = "5.25.0"
 gradle = "9.9.3"
 
